@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak - Wadi &amp; Ikan Asin Nagara - 2510020128</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Wadi<span>Nagara</span></a>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu">&#9776;</button>
+    <nav>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="pesan.html">Pesan</a></li>
+        <li><a href="kontak.html" class="aktif">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="kontainer">
+    <section class="bagian-kontak">
+      <h1 class="judul-bagian">Lokasi Cabang</h1>
+      <table class="tabel-produk">
+        <caption>Daftar cabang Wadi &amp; Ikan Asin Nagara</caption>
+        <thead>
+          <tr>
+            <th>Kota</th>
+            <th>Nama Cabang</th>
+            <th>Alamat</th>
+            <th>Jam Buka</th>
+            <th>Telepon</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2">Banjarmasin</td>
+            <td>Cabang Ayani Pal 7</td>
+            <td>Jl. Ayani Pal 7</td>
+            <td>08.00 - 17.00</td>
+            <td>081257073794</td>
+          </tr>
+          <tr>
+            <td>Cabang Pasar Lama</td>
+            <td>Jl. Pasar Lama No. 12</td>
+            <td>08.00 - 17.00</td>
+            <td>081257073794</td>
+          </tr>
+          <tr>
+            <td>Nagara</td>
+            <td>Cabang Pusat Nagara</td>
+            <td>Jl. Raya Nagara No. 5</td>
+            <td>09.00 - 15.00</td>
+            <td>081257073794</td>
+          </tr>
+          <tr>
+            <td>Kandangan</td>
+            <td>Cabang Kandangan</td>
+            <td>Jl. Jend. Sudirman No. 8</td>
+            <td>09.00 - 15.00</td>
+            <td>081257073794</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5">* Jam buka dapat berubah pada hari libur.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section>
+          <h1 class="judul-bagian">Kritik dan Saran</h1>
+      <form class="form-pesan" id="formKontak" action="#" method="post">
+        <fieldset>
+          <legend>Form Kritik dan Saran</legend>
+          <p>
+            <label for="nama">Nama</label><br>
+            <input type="text" id="nama" name="nama" placeholder="contoh: Siti Aisyah" required>
+          </p>
+          <p>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+          </p>
+          <p>
+            <label for="kategori">Kategori</label><br>
+            <select id="kategori" name="kategori" required>
+              <option value="">-- Pilih kategori --</option>
+              <option value="produk">Produk</option>
+              <option value="pelayanan">Pelayanan</option>
+              <option value="pengiriman">Pengiriman</option>
+              <option value="lainnya">Lainnya</option>
+            </select>
+          </p>
+          <p class="penilaian">
+            <span>Penilaian:</span><br>
+            <input type="radio" id="nilai1" name="nilai" value="1" required>
+            <label for="nilai1">1</label>
+            <input type="radio" id="nilai2" name="nilai" value="2">
+            <label for="nilai2">2</label>
+            <input type="radio" id="nilai3" name="nilai" value="3">
+            <label for="nilai3">3</label>
+            <input type="radio" id="nilai4" name="nilai" value="4">
+            <label for="nilai4">4</label>
+            <input type="radio" id="nilai5" name="nilai" value="5">
+            <label for="nilai5">5</label>
+          </p>
+          <p>
+            <label for="saran">Saran</label><br>
+            <textarea id="saran" name="saran" rows="4" required></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="persetujuan" name="persetujuan" value="setuju" required>
+            <label for="persetujuan">Saya menyatakan bahwa data yang saya berikan sudah benar.</label>
+          </p>
+        </fieldset>
+        <button type="submit">Kirim</button>
+        <button type="reset">Ulangi</button>
+      </form>
+      <div id="ringkasanKontak" class="ringkasan"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Jl. Ayani Pal 7 &middot; WhatsApp:
+      <a href="https://wa.me/6281257073794" target="_blank" rel="noopener noreferrer">081257073794</a>
+    </p>
+    <p>&copy; 2026 Wadi &amp; Ikan Asin Nagara &middot; Shafwannor Ahmad &middot; 2510020128</p>
+  </footer>
+
+  <script src="js/animasi.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

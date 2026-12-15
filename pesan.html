@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan - Wadi &amp; Ikan Asin Nagara - 2510020128</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Wadi<span>Nagara</span></a>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu">&#9776;</button>
+    <nav>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="pesan.html" class="aktif">Pesan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="kontainer">
+    <h1 class="judul-bagian">Formulir Pemesanan</h1>
+
+    <form class="form-pesan" id="formPesan" action="#" method="post">
+      <fieldset>
+        <legend>Data Pemesan</legend>
+
+        <p>
+          <label for="nama">Nama Lengkap</label><br>
+          <input type="text" id="nama" name="nama" placeholder="Contoh: Siti Aisyah" required>
+        </p>
+
+        <p>
+          <label for="wa">Nomor WhatsApp</label><br>
+          <input type="tel" id="wa" name="wa" placeholder="08xxxxxxxxxx" required>
+        </p>
+
+        <p>
+          <label for="email">Alamat Email</label><br>
+          <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+        </p>
+
+        <p>
+          <label for="alamat">Alamat Pengantaran</label><br>
+          <textarea id="alamat" name="alamat" rows="3" required></textarea>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Detail Pesanan</legend>
+
+        <p>
+          <label for="produk">Pilih Produk</label><br>
+          <select id="produk" name="produk" required>
+            <option value="" selected disabled>-- Pilih Produk --</option>
+            <option value="50000">Wadi Patin - Rp50.000</option>
+            <option value="45000">Pakasam - Rp45.000</option>
+            <option value="35000">Ikan Asin Sepat - Rp35.000</option>
+            <option value="40000">Ikan Asin Telang - Rp40.000</option>
+            <option value="55000">Ikan Asin Gabus - Rp55.000</option>
+            <option value="60000">Ikan Asin Papuyu - Rp60.000</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="jumlah">Jumlah</label><br>
+          <input type="number" id="jumlah" name="jumlah" min="1" value="1">
+        </p>
+
+        <p>
+          <label for="tanggal">Tanggal Antar</label><br>
+          <input type="date" id="tanggal" name="tanggal" required>
+        </p>
+
+        <p>
+          Metode Pembayaran:<br>
+          <input type="radio" id="cod" name="bayar" value="cod" checked>
+          <label for="cod">Bayar di tempat (COD)</label><br>
+          <input type="radio" id="transfer" name="bayar" value="transfer">
+          <label for="transfer">Transfer bank</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="kartu" name="kartu">
+          <label for="kartu">Tambah kartu ucapan (gratis)</label>
+        </p>
+      </fieldset>
+
+      <p class="rincian">
+        Subtotal: <span id="subtotal">Rp0</span><br>
+        Ongkir: <span id="ongkir">Rp0</span>
+      </p>
+      <p class="total">Total Bayar: <span id="total">Rp0</span></p>
+      <p id="pesanError" class="error"></p>
+
+      <button type="submit">Kirim Pesanan</button>
+      <button type="reset">Ulangi</button>
+    </form>
+
+    <div id="ringkasan" class="ringkasan"></div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Wadi &amp; Ikan Asin Nagara &middot; Shafwannor Ahmad &middot; 2510020128</p>
+  </footer>
+
+  <script src="js/animasi.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
